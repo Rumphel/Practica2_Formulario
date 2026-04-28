@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="formulario.css">
+    </head>
+    <body>
+        <div>
+        <form onsubmit="validarFormulario(event)">
+            <h1 class="center">Organizando mis finanzazs</h1>
+            <label for="nombre">Nombre completo </label>
+            <br></br>
+            <input type="text" id="nombre" name="nombre">
+            <br></br>
+            <label for="ocupacion">Ocupación </label>
+            <br></br>
+            <input type="text" placeholder= "Estudiante, Médico, Oficinista..." id="ocupacion" name="ocupacion">
+            <br></br>
+            <label for="correo">Correo electrónico </label>
+            <br></br>
+            <input type="email" placeholder= "usuario@gmail.com"id="correo" name="correo">
+            <br></br>
+            <label for="ingresos">Ingresos mensuales </label>
+            <br></br>
+            <input type="number" placeholder= "$40,000" id="ingresos" name="ingresos">
+            <br></br>
+            <label for="fijos">Gastos fijos mensuales </label>
+            <br></br>
+            <input type="number" placeholder= "$25,000" id="fijos" name="fijos">
+            <br></br>
+            <label for="variables">Gastos variables mensuales </label>
+            <br></br>
+            <input type="number" placeholder= "$15,000" id="variables" name="variables">
+            <br></br>
+            <br></br>
+            <button type="submit">ENVIAR</button>
+        </form>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="formulario.js"></script>
+    </body>
+</html>

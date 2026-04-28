@@ -1,0 +1,59 @@
+body{
+    background-image: url("fondo.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+div{
+    height: 900;
+    width: 520px;
+    display: grid;
+    place-items: center;
+    text-align: left;
+    justify-content: left;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #01003cb9;
+}
+
+label{
+    font-size: 30px;
+    font-family: 'Lucida Sans';
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+}
+
+input{
+    background-color: #00a3a98e;
+    border-color: rgba(240, 248, 255, 0);
+    border-radius: 20px;
+    font-size: 20px;
+    
+    height: 25px;
+    width: 485px;
+}
+
+input::placeholder{
+    color: gray;
+}
+
+button{
+    background-color: #900000be;
+    border-radius: 20px;
+    font-size: 30px;
+    color: aliceblue;
+    height: 50px;
+    width: 485px;
+}
+
+.center{
+    text-align: center;
+    font-family: 'Lucida Sans';
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+}
